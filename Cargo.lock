@@ -495,7 +495,7 @@ dependencies = [
 [[package]]
 name = "oidn"
 version = "2.5.1"
-source = "git+https://github.com/Twinklebear/oidn-rs.git#25f4755579473ce11f9f3cd62f63e14b3c918a71"
+source = "git+https://github.com/Twinklebear/oidn-rs.git#c43a4e17f0c0425f927f2e71599caed519c0dc3a"
 dependencies = [
  "bitflags",
  "num_enum",
